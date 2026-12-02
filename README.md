@@ -39,12 +39,4 @@
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 
 ### 🏅 Certifications
-<img src="https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/CKAD-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/CKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-
-### 📊 GitHub Stats
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hyonzin&show_icons=true&count_private=true&theme=default&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyonzin&layout=compact&hide_border=true"/>
-</p>
+<img src="https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/CKAD-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/CKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
